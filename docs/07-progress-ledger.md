@@ -45,7 +45,7 @@
 
 Проверяется сейчас (по задачам):
 
-- [ ] Поиск существующих сторонних разборов/решений ARG и финала (YouTube, Telegram, VK, Habr, DTF, Pikabu, Reddit, GitHub, форумы).
+- [x] Поиск существующих сторонних разборов/решений ARG и финала (YouTube, Telegram, VK, Habr, DTF, Pikabu, Reddit, GitHub, форумы): готового решения/ключа/plaintext нет; см. `docs/04-osint-and-community.md`.
 - [ ] Поиск по коду и paste-сайтам: GitHub/Gist/Sourcegraph/GitLab/pastebin/rentry и т.п. по `KcUNjUUsIWc`, `LXYMa45krME`, `AoGBAKICratUsY89t+4A`, префиксу `nA`.
 - [ ] Свежие публикации русскоязычных соцсетей/мессенджеров после 10:30 UTC 19.12 (включая утверждения чата «1 ключ подошёл», «там ссылка»).
 - [ ] Архивные копии и зеркала: Wayback Machine, archive.today, Invidious/Piped, кеши метаданных/live-чата, реуплоады.

@@ -10,6 +10,14 @@
 - **Аудио:** хоровая/инструментальная музыка без слов; ритм ~0.6 с, бар ~2.4 с, инструментальная вставка ~28.8–33.6 с. Проверены стерео/фаза, mid/side, разностный канал, LSB, эхо, спектрограммы, Морзе/DTMF/SSTV, ускорение/замедление, реверс, Demucs-разделение — скрытого `p/q`, текста, ID или инструкций нет (включая Opus 48 кГц).
 - **Полезные ограничения:** OAEP-SHA-256 вмещает максимум `128 − 2·32 − 2 = 62` байта открытого текста; этого хватает на 11-символьный YouTube ID, короткую ссылку или фразу.
 
+![Контактный лист кадров финального ролика «конец»](images/08-side-branches/08-final-video-frames.png)
+
+*Ключевые кадры финального ролика «конец»: интро, экран RSA-1024 и прощание.*
+
+![Waveform и спектрограмма аудио финального ролика](images/08-side-branches/07-final-video-spectrogram.png)
+
+*Waveform и спектрограмма аудио финального ролика: скрытых сигналов/голоса не обнаружено.*
+
 ## Ложные/побочные следы
 
 - `nD` (O→0) и «повреждённый фанатский PEM» с 7 ошибками — не второй ключ; корректный ключ только `nA` (см. `01-final-rsa.md`).
@@ -19,6 +27,30 @@
 ## Новый ролик Krutoi2006 `OtMGZtZX22w` («0\n1»)
 
 Опубликован 2026-12-18 00:01 UTC на канале `@krutoixs`/`krutoi2006`.
+
+![Обложка ролика Krutoi2006 OtMGZtZX22w](images/08-side-branches/01-krutoi-cover.png)
+
+*Обложка ролика Krutoi2006 `OtMGZtZX22w` («0\n1»).*
+
+![Жёлтые Base64-фрагменты из ролика Krutoi2006](images/08-side-branches/02-krutoi-yellow-fragments.png)
+
+*Четыре жёлтых Base64-фрагмента: `TFhZ|TWE0|NWty|TUU=` → `TFhZTWE0NWtyTUU=` → `LXYMa45krME`.*
+
+![Кадр с сеткой 8×5 и кодом 1.2.6](images/08-side-branches/03-krutoi-grid-126.png)
+
+*Кадр 28.56 с: сетка 8×5 и красный код `1.2.6`.*
+
+![Кадр с шифром Цезаря −3](images/08-side-branches/04-krutoi-caesar-frame.png)
+
+*Кадр 52.4 с: Цезарь −3 → «ВЕРСИЯ 1.2.6 ПОМНИТ ТЕБЯ».*
+
+![Схема Vigenère и кодов ролика Krutoi2006](images/08-side-branches/05-vigenere-and-codes-scheme.png)
+
+*Схема: Vigenère с ключом `LXYMAKRME` → `EXSPECTATE CONTINUATIONEM A KRIPER2004. HOC MENSE ERIT`; коды `1.2.6` и цепочка → `LXYMa45krME`.*
+
+![Спектрограмма аудио ролика Krutoi2006](images/08-side-branches/06-krutoi-audio-spectrogram.png)
+
+*Спектрограмма аудио `OtMGZtZX22w` со скрытыми глифами.*
 
 - **Описание (decimal bytes → ASCII):**
   `PUQBEMKMXP ZMZTSEGEEFMZEW R WVTMCD2004. HYT YIYPC QRSK`
@@ -33,6 +65,18 @@
 - ровно 3331 символ = 79 повторов 42-символьной фразы `atendu la duan parton de la rivereto poste` («жди вторую часть стрима позже»);
 - 4 аномалии: пропуск ` poste` (14-й повтор), лишнее ` posteate` (39-й), лишний перенос строки (60-й), вставка `@LXYMa45krME` вместо `ate` (72-й);
 - A1Z26 размеров аномалий `6,9,1,12` = `FAIL` (спекулятивно); скрытого ключа/ранга/ссылки нет; вероятно, промо стрима/копипаст-шум.
+
+![Визуализация аномалий Esperanto-поста](images/08-side-branches/10-esperanto-post-anomalies.png)
+
+*Esperanto-пост: 79 повторов фразы, 4 аномалии; `FAIL` — спекулятивная трактовка.*
+
+![Фейковый Twitch-канал larper20042](images/08-side-branches/09-larper20042-fake-twitch.png)
+
+*Пародийный Twitch-канал `larper20042` — фейк, не источник ключа.*
+
+![Спектрограммы WAV из Telegram](images/08-side-branches/11-telegram-wav-spectrograms.png)
+
+*Спектрограммы WAV #14465 и #14459 из публичной Telegram-группы; ключа/целевого сигнала нет.*
 
 ## Приватный ключ из Telegram
 
