@@ -74,7 +74,7 @@ print(r if r is not None else "")' 2>/dev/null)
     cur=$(stat -c %s "$f")
     old=$(cat "$CHAT_BASELINE_FILE" 2>/dev/null || echo 0)
     if [ "$cur" -gt "$old" ]; then
-      tail -c +$((old+1)) "$f" | head -c 200000 | grep -a -i -E 'ключ.*(подош|совпал|нашл|нашел|верн|расшифр)|расшифр|plaintext|target_found|верный ключ|нашел ключ|нашёл ключ|BEGIN PRIVATE KEY|AoGBAKICratUs|KICratUsY89' | head -3 > "$STATE/chat_hit.tmp" || true
+      tail -c +$((old+1)) "$f" | head -c 200000 | grep -a -i -E 'ключ.*(подош|совпал|нашл|нашел)|наш[её]л ключ|ключ подош[её]л|верный ключ|ключ найден|расшифровал[а-я]* (rsa|ключ|шифр|пароль|текст)|получил[а-я]* открыт[а-я]* текст|plaintext|target_found|target_plaintext|BEGIN PRIVATE KEY' | head -3 > "$STATE/chat_hit.tmp" || true
       if [ -s "$STATE/chat_hit.tmp" ]; then
         echo "INTERESTING chat mention: $(head -c 500 "$STATE/chat_hit.tmp")"
         exit 0
