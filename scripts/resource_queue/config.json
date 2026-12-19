@@ -1,0 +1,8 @@
+{
+  "agent_cpus": [21, 22, 23],
+  "max_jobs": 3,
+  "default_timeout": 1800,
+  "nice": 10,
+  "state_dir": "state",
+  "logs_dir": "logs"
+}
