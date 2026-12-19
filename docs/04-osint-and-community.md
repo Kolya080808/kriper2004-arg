@@ -6,6 +6,39 @@
 
 ## Публичные разборы и каналы
 
+![Карточка канала @LXYMa45krME после стрима](images/11-osint-infra/04-osint-youtube-channel-doronin.png)
+
+*Канал `@LXYMa45krME` после стрима переименован в «Доронин Сергей»; старые видео и запись стрима скрыты, остались пост «Здравствуйте.» и короткий эфир `khuZ5192zgI`.*
+
+![Пост Здравствуйте](images/11-osint-infra/05-osint-youtube-post-zdravstvuyte.png)
+
+*Единственный текстовый пост на канале после переименования — «Здравствуйте.» (~11:37 UTC, 19.12.2026).*
+
+![Новый короткий эфир khuZ5192zgI](images/11-osint-infra/06-osint-short-stream-khuZ5192zgI.png)
+
+*Новый короткий эфир `khuZ5192zgI` (413 с, 11:12:51 UTC) на переименованном канале: обложка и публичные метаданные.*
+
+![Записи финала от kkZn](images/11-osint-infra/07-osint-kkzn-final-recordings.png)
+
+*Записи финала основного стрима от канала kkZn: 4 части, суммарно 12:32, окно ~10:58:33–11:11:05 UTC.*
+
+![Ролик MSTAR про последний ключ](images/11-osint-infra/08-osint-mstar-last-key.png)
+
+*Ролик MSTAR «последний ключ» (`Vc_mvOPjlYs`, 543 с, 12:21:34 UTC): заголовок обещает ключ, но в описании только ссылка на короткий эфир `khuZ5192zgI`.*
+
+![Telegram-канал LXYMa45krME](images/11-osint-infra/09-osint-telegram-lxy.png)
+
+*Telegram-канал `t.me/LXYMa45krME`: имя-хеш `SHA1("3301")`, описание `0 z` и три поста от 16.12.2026; авторство не подтверждено.*
+
+![Публичные Telegram-площадки сообщества](images/11-osint-infra/10-osint-telegram-community.png)
+
+*Публичные Telegram-площадки сообщества: основной чат `t.me/kripershifer` и группа `t.me/kriper2004_ARG`.*
+
+![Twitch larper20042 — пародия](images/11-osint-infra/11-osint-twitch-larper20042-parody.png)
+
+*Twitch-канал `larper20042` — пародия/фейк; не является официальным источником.*
+
+
 - **`neriusshadow/kriper2004arg`** — подробный русскоязычный разбор всей цепочки; в `analysis/end/stream.md` (обновление 18 декабря) описаны стрим `KcUNjUUsIWc`, скачок с №998 668 на №10 000, карточки ключей и проверка №9999. Репозиторий также фиксирует комментарии, таймлайн и технические детали.
 - **`tttsss228007-ctrl/kriper2004-arg`**, **`safdafang/kriper2004-arg`**, **`Data-Name-ID/kriper2004-arg-map`** — сторонние архивы/разборы (без найденного ключа).
 - **`doranchak/misc-crypto-mysteries`** (issue #2) — независимая попытка анализа; содержит ошибку чтения PEM (`O→0`, `l→1`), из-за которой факторизовался ложный `nD`; к настоящему `nA` это отношения не имеет.
