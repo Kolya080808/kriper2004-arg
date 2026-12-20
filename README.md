@@ -498,7 +498,10 @@ L9g2wx5aQxCQyNHSoFX9mxHWGJC1dkKTyh5AqiqG+ek=
 - [`docs/04-osint-and-community.md`](docs/04-osint-and-community.md) — кто ещё дошёл до стрима и что известно сообществу;
 - [`docs/05-infrastructure-and-queue.md`](docs/05-infrastructure-and-queue.md) — очередь ресурсов, watchdog и wake-watcher;
 - [`docs/06-timeline-and-status.md`](docs/06-timeline-and-status.md) — хронология и чек-лист;
-- [`docs/07-progress-ledger.md`](docs/07-progress-ledger.md) — журнал покрытия, отрицательных результатов и тупиков по задачам.
+- [`docs/07-progress-ledger.md`](docs/07-progress-ledger.md) — журнал покрытия, отрицательных результатов и тупиков по задачам;
+- [`docs/08-unconfirmed-theories-and-leads.md`](docs/08-unconfirmed-theories-and-leads.md) — неподтверждённые теории, слухи, опровергнутые версии и открытые лиды;
+- [`docs/09-latest-leads-and-theories.md`](docs/09-latest-leads-and-theories.md) — свежие лиды, слухи и изменения после 00:20 UTC 20.12.2026 (дельта к 08/10);
+- [`docs/10-theories-factcheck.md`](docs/10-theories-factcheck.md) — матрица статусов и фактчек неподтверждённых теорий (50 утверждений).
 
 ## Что остаётся открытым
 
