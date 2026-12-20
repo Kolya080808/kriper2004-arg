@@ -1,5 +1,9 @@
 # 05. Инфраструктура: очередь ресурсов, watchdog и wake-watcher
 
+> **Канонический разбор по видео:** [`videos/8-live-stream-top-10000-private-keys.md`](videos/8-live-stream-top-10000-private-keys.md), [`videos/9-live-stream-station-20-04-rxc3l0hbegs.md`](videos/9-live-stream-station-20-04-rxc3l0hbegs.md), [`videos/10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md`](videos/10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md).
+
+> **Навигация:** карта документов — [`README.md`](README.md); консолидированное видео-досье — [`00-video-dossiers.md`](00-video-dossiers.md).
+
 Локальные пути и имена каталогов в публичной документации не раскрываются; все пути ниже описываются относительно рабочего каталога исследователя.
 
 ## Зачем это
@@ -18,7 +22,7 @@
 - `queue_daemon.py` — демон очереди (файловые задания в `state/pending`, статусы в `state/jobs`, логи в `logs/`).
 - `qrun` — CLI: отправка/ожидание/статус/список/отмена.
 - `config.json`:
-  - `agent_cpus: [21, 22, 23]`
+  - `worker_cpus: [21, 22, 23]`
   - `max_jobs: 3`
   - `nice: 10`
   - `default_timeout: 1800`

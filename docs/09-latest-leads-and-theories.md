@@ -1,5 +1,9 @@
 # 09. Свежие лиды, слухи и изменения после 00:20 UTC 20.12.2026
 
+> **Канонический разбор по видео:** [`videos/9-live-stream-station-20-04-rxc3l0hbegs.md`](videos/9-live-stream-station-20-04-rxc3l0hbegs.md), [`videos/10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md`](videos/10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md), [`videos/11-lgnzo6-wcfq-walterino-recap.md`](videos/11-lgnzo6-wcfq-walterino-recap.md), [`videos/13-sites-doronin-and-communities.md`](videos/13-sites-doronin-and-communities.md).
+
+> **Навигация:** карта документов — [`README.md`](README.md); консолидированное видео-досье — [`00-video-dossiers.md`](00-video-dossiers.md). См. также видео-досье: разделы 4 (`RXC3l0hbegs`), 5 (`3yUki0gNevU`) и 6 (сайты/Телеграм/VK) — там собраны актуальные таймлайны, таблицы и ссылки.
+
 **Срез:** 2026-12-20, 00:20–01:03 UTC (все времена — UTC, если не указано иное; последние сетевые проверки — 00:47–01:01 UTC, последние данные стрима/чата — 01:03 UTC).
 **Что это:** дельта-обновление к [`08-unconfirmed-theories-and-leads.md`](08-unconfirmed-theories-and-leads.md) и [`10-theories-factcheck.md`](10-theories-factcheck.md). Ранее разобранные версии я не повторяю; ниже — только то, что появилось или изменилось после среза ~00:20 UTC. Более ранний контекст по сайту, стриму, RDP и OSINT — в [`04-osint-and-community.md`](04-osint-and-community.md), [`07-progress-ledger.md`](07-progress-ledger.md) и [`08-unconfirmed-theories-and-leads.md`](08-unconfirmed-theories-and-leads.md).
 

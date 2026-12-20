@@ -1,5 +1,9 @@
 # 08. Неподтверждённые теории, слухи и открытые лиды
 
+> **Канонический разбор по видео:** [`videos/7-konec.md`](videos/7-konec.md), [`videos/8-live-stream-top-10000-private-keys.md`](videos/8-live-stream-top-10000-private-keys.md), [`videos/9-live-stream-station-20-04-rxc3l0hbegs.md`](videos/9-live-stream-station-20-04-rxc3l0hbegs.md), [`videos/10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md`](videos/10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md), [`videos/11-lgnzo6-wcfq-walterino-recap.md`](videos/11-lgnzo6-wcfq-walterino-recap.md), [`videos/12-side-videos.md`](videos/12-side-videos.md), [`videos/13-sites-doronin-and-communities.md`](videos/13-sites-doronin-and-communities.md).
+
+> **Навигация:** карта документов — [`README.md`](README.md); консолидированное видео-досье — [`00-video-dossiers.md`](00-video-dossiers.md) (краткая сводка опровергнутого — подраздел 7.2); матрица фактчека — [`10`](10-theories-factcheck.md).
+
 Я собрал здесь версии, гипотезы, слухи и зацепки по ARG kriper2004, которые на момент среза **не стали подтверждёнными фактами**, включая уже опровергнутые и откровенно тролльские. Для ARG это важно само по себе: неподтверждённые ветки — часть картины, они объясняют, откуда взялись многие «находки» сообщества, и помогают не принимать вброс за решение.
 
 **Срез:** 2026-12-20 ~00:50 UTC (03:50 МСК). Новый стрим `RXC3l0hbegs` на 00:48 UTC ещё шёл вживую, сайт `komputerhelp24.ru` продолжал меняться, поэтому часть статусов может устареть сразу после среза. Факты и слухи ниже намеренно разделены; если подтверждена только часть утверждения, это оговорено отдельно. Я не публикую здесь полные приватные ключи, пароли и личные контакты: ARG-данные по RDP/логинам кратко упомянуты или даны ссылкой на [`04-osint-and-community.md`](04-osint-and-community.md). Все ссылки — относительные, на файлы этого репозитория.

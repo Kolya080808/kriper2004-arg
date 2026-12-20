@@ -1,5 +1,9 @@
 # 03. Медиа, аудио и боковые ветки
 
+> **Канонический разбор по видео:** [`videos/4-chasovoy-0.md`](videos/4-chasovoy-0.md), [`videos/5-pointofnoretur.md`](videos/5-pointofnoretur.md), [`videos/6-pozdravlyaem.md`](videos/6-pozdravlyaem.md), [`videos/7-konec.md`](videos/7-konec.md), [`videos/12-side-videos.md`](videos/12-side-videos.md).
+
+> **Навигация:** карта документов — [`README.md`](README.md); консолидированное видео-досье — [`00-video-dossiers.md`](00-video-dossiers.md) (разделы 1–2).
+
 ## Финальный ролик «конец»: видео, контейнер, аудио
 
 Проверялись локальная 360p-копия (itag 18), а также оригинальные потоки 720p: H.264 (itag 136), VP9 (itag 247), Opus 48 кГц (itag 251), AAC (itag 140).

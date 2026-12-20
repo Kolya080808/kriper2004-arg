@@ -1,5 +1,9 @@
 # 06. Хронология и текущий статус
 
+> **Канонический разбор по видео:** [`videos/1-0-0.md`](videos/1-0-0.md), [`videos/7-konec.md`](videos/7-konec.md), [`videos/8-live-stream-top-10000-private-keys.md`](videos/8-live-stream-top-10000-private-keys.md), [`videos/9-live-stream-station-20-04-rxc3l0hbegs.md`](videos/9-live-stream-station-20-04-rxc3l0hbegs.md), [`videos/10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md`](videos/10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md), [`videos/13-sites-doronin-and-communities.md`](videos/13-sites-doronin-and-communities.md).
+
+> **Навигация:** карта документов — [`README.md`](README.md); консолидированное видео-досье — [`00-video-dossiers.md`](00-video-dossiers.md).
+
 ## Хронология (UTC)
 
 | Время | Событие |

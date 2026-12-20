@@ -1,5 +1,9 @@
 # 10. Матрица статусов и фактчек неподтверждённых теорий
 
+> **Канонический разбор по видео:** [`videos/7-konec.md`](videos/7-konec.md), [`videos/8-live-stream-top-10000-private-keys.md`](videos/8-live-stream-top-10000-private-keys.md), [`videos/9-live-stream-station-20-04-rxc3l0hbegs.md`](videos/9-live-stream-station-20-04-rxc3l0hbegs.md), [`videos/10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md`](videos/10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md), [`videos/11-lgnzo6-wcfq-walterino-recap.md`](videos/11-lgnzo6-wcfq-walterino-recap.md), [`videos/12-side-videos.md`](videos/12-side-videos.md), [`videos/13-sites-doronin-and-communities.md`](videos/13-sites-doronin-and-communities.md).
+
+> **Навигация:** карта документов — [`README.md`](README.md); консолидированное видео-досье — [`00-video-dossiers.md`](00-video-dossiers.md) (подраздел 7.2 — сводка опровергнутого).
+
 Я свёл в одну матрицу все спорные, неподтверждённые и откровенно тролльские утверждения, которые встречал в локальных отчётах, чатах, 2ch и группах сообщества по ARG kriper2004. Срез — **20.12.2026 ~03:50 UTC**; для части объектов указан последний доступный локальный срез (стрим `RXC3l0hbegs` — live на 00:46 UTC, сайт `komputerhelp24.ru` — состояние на 23:45 UTC, 2ch — до ~00:03 UTC).
 
 Я не повторял тяжёлые вычисления и не запускал новые атаки: опирался на уже выполненные проверки, сохранённые кадры/логи/архивы и локальные отчёты. Отдельно я сверил только расшифровку заголовка/описания `WqhIdpUKxsw` (hex `444956494E41535449` = `DIVINASTI`, Base64-описание и морзянка). Полные приватные ключи, пароли, личные контакты и абсолютные пути в документ не переношу; ключи приведены только префиксами.

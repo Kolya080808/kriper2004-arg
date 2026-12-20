@@ -1,5 +1,9 @@
 # 01. Финальный RSA-1024 из ролика «конец»
 
+> **Канонический разбор по видео:** [`videos/7-konec.md`](videos/7-konec.md).
+
+> **Навигация:** карта документов — [`README.md`](README.md); консолидированное видео-досье — [`00-video-dossiers.md`](00-video-dossiers.md) (раздел 1).
+
 Видео: [`mPEs-TdmdQk`](https://youtu.be/mPEs-TdmdQk) («конец», 1:00, канал `kriper2004 live`). Экран RSA — примерно 0:21.69–0:50.05.
 
 ![Полный экран RSA-1024 из ролика «конец»](images/07-konec/04-rsa-screen-30s.png)
