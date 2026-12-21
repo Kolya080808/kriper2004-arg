@@ -56,7 +56,7 @@
 
 *Финальное окно 10:25–11:15 UTC: №204, №14, 14 карточек ключей и заставка «Конец».*
 
-**Ключ №1** — `AoGBAJyz/3fOiWdKvgr/…`, модуль `9cb3ff77ce89674abe0a…` (карточка 42526, также публиковался в Telegram и показан в `V2pDfgASIMM`). Он валиден сам по себе, но **не целевой**: `n ≠ nA`, `gcd(nA,n)=1`, OAEP не расшифровывает `rsa-end.txt`.
+**Ключ №1** — DER-префикс `AoGBAJyz/3fOiWdKvgr/039GsMTrLH8wwaEPKR322CK5djPkhDTo8Kjlmzlyj3rzZZBAgkjCYPDfMN2ZZgjrQO5M17htLMBCRn4o`, публичный modulus (1024 бит, hex) `9cb3ff77ce89674abe0affd37f46b0c4eb2c7f30c1a10f291df6d822b97633e48434e8f0a8e59b39728f7af36590408248c260f0df30dd996608eb40ee4cd7b86d2cc042467e28defaacf414f9631a63cc5e9e0326cace78b6aa14130e214967241c6898c252a2ef0a197ec2e330b13bd4105321bea2c805320014e2c939743f` (карточка 42526, также публиковался в Telegram и показан в `V2pDfgASIMM`). Он валиден сам по себе, но **не целевой**: `n ≠ nA`, `gcd(nA,n)=1`, OAEP не расшифровывает `rsa-end.txt`. Полное PEM-тело приватного ключа в публичный репозиторий не переносится — только префикс и публичный modulus.
 
 ## «КОНЕЦ», рабочий стол, Блокнот и RDP-пары
 
@@ -82,7 +82,7 @@
 
 *Рабочий стол в 1080p-записи `kkZn` ч4: тот же стол и Блокнот на фоне страницы YouTube.*
 
-- **RDP-пары:** в старом сюжете из чата/Telegram фигурировали IP `147.45.199.32:3389`, ПК `DESKTOP-R7MKQ04\WORKGROUP`, длинный пароль-приманка и пары `CB1-234/R26SR64P` и др. **Рабочий вход** был найден для `XN2-566 / WR56SRMA` (19.12 17:41–17:41:58 UTC, `xfreerdp` с `/sec:tls`, сессия ~12 с, виртуальный рабочий стол Linux/xrdp с ~100 файлами-приманками `XN2_566_*`; повторно та же пара уже не подошла — пары ротировались). Позже в новом стриме появился кандидат `AAB-324 / PCHKHNYM`; на 03:59–04:17 UTC 20.12 RDP лежал на уровне X.224/TLS, вход не выполнялся. Подробнее — в [`../04-osint-and-community.md`](../04-osint-and-community.md), [`../09-latest-leads-and-theories.md`](../09-latest-leads-and-theories.md) и [`13-sites-doronin-and-communities.md`](13-sites-doronin-and-communities.md).
+- **RDP-пары:** в старом сюжете из чата/Telegram фигурировали IP `147.45.199.32:3389`, ПК `DESKTOP-R7MKQ04\WORKGROUP`, длинный пароль `7mQ2pL9xR4vT8nB6kW1zY5cH3jF0gD8sA2eU6iO4rM7tP9wX5yN1bV3qZ8lK6hJ4dG2fC0aS7eR9uI5oP3mN8bV6xZ2cQ4wL1yK7jH5gF3dS9aE6rT2uY8iO0pM4nB7vC5xZ3lK` и пары `CB1-234/R26SR64P`, `TT6-929/SCRK4TA9`, `sergej_doronin/SP29FRMX`, `ZJ1-261/VFTDJH4B`, `BD7-892/DC78H8X7`, `WW4-168/Z3L5U3VY` и др. **Рабочий вход** был найден для `XN2-566 / WR56SRMA` (19.12 17:41–17:41:58 UTC, `xfreerdp` с `/sec:tls`, сессия ~12 с, виртуальный рабочий стол Linux/xrdp с ~100 файлами-приманками `XN2_566_*`; повторно та же пара уже не подошла — пары ротировались). Позже в новом стриме появился кандидат `AAB-324 / PCHKHNYM`; на 03:59–04:17 UTC 20.12 RDP лежал на уровне X.224/TLS, вход не выполнялся. Подробнее — в [`../04-osint-and-community.md`](../04-osint-and-community.md), [`../09-latest-leads-and-theories.md`](../09-latest-leads-and-theories.md) и [`13-sites-doronin-and-communities.md`](13-sites-doronin-and-communities.md).
 
 ## Связанные записи и перезаливы
 
