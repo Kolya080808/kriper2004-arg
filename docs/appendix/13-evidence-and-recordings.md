@@ -209,18 +209,18 @@
 ```text
 GCBAGHBQQGKQMCJKQZEIN5YNAECQ2MEB
 Q4YGMBQJFKDERBXXBUAQKDBQLECEMCIN
-ADTSEBJSRBXXEGJ45USOUBXNOTLJ2UEK
-UDGQU3Z5ZBX5NL2QDGOT2OUON6EH7CJT
+ADTSEBJSRBXXEGJ45USOVBXNOTLJ2VEK
+VDGQV3Z5ZBX5NL2QDGOT2OUON6EH7CJT
 zftulojq72jsmsx4bftbjwlff4sgyawh
 ```
 
-- **100 байт DER (hex; SHA-256 префикса `326da01074eaca9917bc1a05bcd1de24a22dcf78ff734136d9fb9062388199e0`):**
+- **100 байт DER (hex; SHA-256 префикса `e238565ea2a7d8f7ba660390756855fe81d1ddadf7bfa7a1e5d9a48a4a975887`):**
 
 ```text
-3082031c30819506092a864886f70d01050d308187306606092a864886f70d01050c30590446090d00e7220532886f72193ced24ea06ed74d69d508aa0cd0a6f3dc86fd6af50199d3d3a8e6f887f8933c96745b930fe93264afc096614d9652f246c02c7
+3082031c30819506092a864886f70d01050d308187306606092a864886f70d01050c30590446090d00e7220532886f72193ced24ea86ed74d69d548aa8cd0aef3dc86fd6af50199d3d3a8e6f887f8933c96745b930fe93264afc096614d9652f246c02c7
 ```
 
-- **ASN.1 (truncated DER):** offset 0 — `30 82 03 1c` (`SEQUENCE`, длина 796, всего объект 800 Б); offset 4 — `30 81 95` (`AlgorithmIdentifier`, 149); offset 7 — OID `1.2.840.113549.1.5.13` (`id-PBES2`); offset 18 — `30 81 87` (`PBES2-params`, 135); offset 21 — `30 66` (`keyDerivationFunc`, 102); offset 23 — OID `1.2.840.113549.1.5.12` (`id-PBKDF2`); offset 34 — `30 59` (`PBKDF2-params`, 89); offset 36 — `04 46` (`OCTET STRING` salt, 70 Б); offset 38–99 — 62 из 70 байт соли `090d00e7220532886f72193ced24ea06ed74d69d508aa0cd0a6f3dc86fd6af50199d3d3a8e6f887f8933c96745b930fe93264afc096614d9652f246c02c7`; недостающие 700 байт — 8 байт соли, `iterationCount`, `prf`, `encryptionScheme`/IV и `encryptedData` (ciphertext).
+- **ASN.1 (truncated DER):** offset 0 — `30 82 03 1c` (`SEQUENCE`, длина 796, всего объект 800 Б); offset 4 — `30 81 95` (`AlgorithmIdentifier`, 149); offset 7 — OID `1.2.840.113549.1.5.13` (`id-PBES2`); offset 18 — `30 81 87` (`PBES2-params`, 135); offset 21 — `30 66` (`keyDerivationFunc`, 102); offset 23 — OID `1.2.840.113549.1.5.12` (`id-PBKDF2`); offset 34 — `30 59` (`PBKDF2-params`, 89); offset 36 — `04 46` (`OCTET STRING` salt, 70 Б); offset 38–99 — 62 из 70 байт соли `090d00e7220532886f72193ced24ea86ed74d69d548aa8cd0aef3dc86fd6af50199d3d3a8e6f887f8933c96745b930fe93264afc096614d9652f246c02c7`; недостающие 700 байт — 8 байт соли, `iterationCount`, `prf`, `encryptionScheme`/IV и `encryptedData` (ciphertext).
 
 ![Официальный Telegram t.me/krip204: фрагмент ключа (5 строк Base32)](../images/16-latest-evidence/22-official-tg-krip204-keypart-1280x720.jpg)
 

@@ -30,8 +30,8 @@ def main():
         text = (
             "GCBAGHBQQGKQMCJKQZEIN5YNAECQ2MEB"
             "Q4YGMBQJFKDERBXXBUAQKDBQLECEMCIN"
-            "ADTSEBJSRBXXEGJ45USOUBXNOTLJ2UEK"
-            "UDGQU3Z5ZBX5NL2QDGOT2OUON6EH7CJT"
+            "ADTSEBJSRBXXEGJ45USOVBXNOTLJ2VEK"
+            "VDGQV3Z5ZBX5NL2QDGOT2OUON6EH7CJT"
             "zftulojq72jsmsx4bftbjwlff4sgyawh"
         )
     raw = b32_decode(text)
