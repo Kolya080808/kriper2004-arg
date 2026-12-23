@@ -33,6 +33,8 @@
 
 *Сопоставление состояний `komputerhelp24.ru` (`finEXE666.svg` → `666.svg`, `timecode 7:23 → 7:32`, `<!-- that was the hint -->`) с фронтендом `cicada204.ru`.*
 
+- **23.12.2026 ~06:30 UTC:** root вырос до **44 984 Б**; `?screen=1` — `on:true`, `text:"STOP"`, `duration=64 800 000` мс (18 ч), `end=1798049264353` → **2026-12-23 18:07:44 UTC**. В блоках: `👀`, видео `video-71aa6de25df46ca64d7bb9ea7a5b6b6f.mp4`, синий текст **`aILUkIbc5SQ`**, HTML-анимация **`SD-CounterAttack`** («Counter attack activity»), поле `ask` — `.2.2.2211111111111111111`. `aILUkIbc5SQ` — YouTube ID отдельного live-стрима **«cam44»** на канале `@wd24ysadf` (`UCvwbFeGEbvipVqGLwDU1h4g`, ~497 подписчиков, трансляция началась 21.12.2026, на 23.12 ~06:37 UTC ~3 зрителя). Это совпадает с сообщением в чате `WIxSJqbeiwg` про «отдельный стрим с камерой 04 по ссылке». Ключей/PEM/`nA` в проверенных новых данных нет.
+
 ## `cicada204.ru`
 
 - **Старый снимок (Wayback 19.12 17:13:52 UTC):** title `komputerhelp24.ru`, синий фон, иероглифы, форма `maxlength=3`; JS: `204` → красный круг на 1 с, `666` → фон `#990000`/Old English/иероглифы, иначе редирект на YouTube; внизу «Сайт создан при поддержке Сергея Доронина.». Archive.org item `cicada204.ru` подтверждает старую версию.
