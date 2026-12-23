@@ -2,7 +2,7 @@
 
 Это публичная документация моего расследования ARG kriper2004. Главный вход — **отдельные файлы по видео и стримам в корне `docs/`**, в порядке прохождения цепочки: видео 1 → 2 → 3 → 4 → 5 → 6 → 7, затем live-стримы 8 → 9 → 10 и боковые ветки 11 → 12 → 13. Старые тематические документы `01`–`10` и `13` перенесены без переименований в [`appendix/`](appendix/) как подробные отчёты/архив.
 
-Срез: **23.12.2026 ~16:05 UTC**. Целевой приватный ключ/открытый текст финального RSA-1024 пока не найдены; перебор `window_scan` идёт (`found=null`). Новое официальное видео Крипера «Информация» на YouTube `@kriper2004` (`vdO39kSQrsQ`, 23.12 15:16:44 UTC) ключей не содержит; в `t.me/krip204` всё ещё 3 поста, второй части ключа нет.
+Срез: **23.12.2026 ~16:30 UTC**. Целевой приватный ключ/открытый текст финального RSA-1024 пока не найдены; перебор `window_scan` идёт (`found=null`). Новое официальное видео Крипера «Информация» на YouTube `@kriper2004` (`vdO39kSQrsQ`, 23.12 15:16:44 UTC): в доступных метаданных/описании и проверенных комментариях крипто-артефактов/ключей нет; транскрипт/аудио публично недоступны из-за YouTube bot-check; «мы/вы молодцы» — только со слов зрителей, не подтверждено. В `t.me/krip204` всё ещё 3 поста, второй части ключа нет.
 
 ## Видео и стримы — в порядке прохождения ARG
 
@@ -12,7 +12,7 @@
 4. [Видео 4. Часовой «0» (`aZF9-KtOEZM`) → `EB-1yVMK5l8`](4-chasovoy-0.md) — «час тишины»: максимум яркости за 108 000 кадров H.264 (порог 80), лицо и адрес; звук — абсолютный ноль; код в `scripts/solutions/4-chasovoy-0/`.
 5. [Видео 5. «ointofnoretur» (`EB-1yVMK5l8`) → `EpVLMRupVRE`](5-pointofnoretur.md) — строка `EpqVLMZRup2VRE`, удаление каждого 4-го знака справа (`q`, `Z`, `2`); 364 варианта перебора; код в `scripts/solutions/5-pointofnoretur/`.
 6. [Видео 6. «поздравляем» (`EpVLMRupVRE`) → `mPEs-TdmdQk`](6-pozdravlyaem.md) — последний кадр №899 (29.9966 с), 11 предметов и смайлики `PETQ`; код в `scripts/solutions/6-pozdravlyaem/`.
-7. [Видео 7. «конец» (`mPEs-TdmdQk`): финальный RSA-1024](7-konec.md) — `nA`, OAEP-SHA-256, ловушка `nD`, маркер `AoGBAKICratUsY89t+4A`, все атаки/seed/окно/перебор, двухфронтовый CPU+планируемый CUDA, статус; код в `scripts/solutions/7-konec/`.
+7. [Видео 7. «конец» (`mPEs-TdmdQk`): финальный RSA-1024](7-konec.md) — `nA`, OAEP-SHA-256, ловушка `nD`, маркер `AoGBAKICratUsY89t+4A`, все атаки/seed/окно/перебор, двухфронтовый CPU+CUDA (хост и ноутбук), статус; код в `scripts/solutions/7-konec/`.
 8. [Видео 8. Старый live-стрим `KcUNjUUsIWc` — «Топ 10000 самых приватных ключей»](8-live-stream-top-10000-private-keys.md) — ранги `#3301/#2004/#204`, финал `#14–#1`, ключ №1 `9cb3ff77…`, homoglyph `к`, «КОНЕЦ»/рабочий стол/Блокнот, RDP-пары, ключи-обманки, archive.org; код в `scripts/solutions/8-live-stream-top-10000-private-keys/`.
 9. [Видео 9. Новый live-стрим `RXC3l0hbegs` — «station 20-04»](9-live-stream-station-20-04-rxc3l0hbegs.md) — таймлайн, «СЕКТОР», **полные PEM-блоки и проверки четырёх ключей-обманок `LG6-208`/`VU5-433`/`6HI-364`/`#002397`**, длинный Base64-тикер 3816→2860 байт, радио-HUD `4625`, синий терминал 22:31 и `timecode 7:32`, «И не уходи.», DVR/POT, Minecraft «ключ потока»; код в `scripts/solutions/9-live-stream-station-20-04-rxc3l0hbegs/`.
 10. [Видео 10. Новый live-стрим `3yUki0gNevU` — «Штаб-квартира 20-04. Прямая трансляция.»](10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md) — DVR, морзе 883 Гц и русские слова, CCTV-экраны/цифры, storyboard M61 BIOS (в 720p не подтверждён), 52:14, сдвиг ~1432 с, **официальные Telegram/VK/YouTube Крипера (`t.me/krip204`, `vk.ru/kriper2004`, `@kriper2004` — «Информация» `vdO39kSQrsQ`, `kripershifer1` #63–#66), дата `31/12/26`, «первый ключ из десяти» — 100 из 800 байт PKCS#8 PBES2/PBKDF2**; код в `scripts/solutions/10-live-stream-shtab-kvartira-20-04-3yuki0gnevu/`.
@@ -21,6 +21,8 @@
 13. [Видео 13. Сайты Доронина, сообщества и инфраструктура](13-sites-doronin-and-communities.md) — `komputerhelp24.ru` (вся цепочка состояний, `find.webm`, `url.png`, `hint.wav`→`20-04`, `REMEMBER.png`, `12PSJ+3`, `new stage`→`door04`→`he escaped`, `21:12`/`tommorow 21:12`/`scale.png`), `cicada204.ru`, `computerhelp24.ru`, `kriper.cyou`, `band-dove-i3ovb.ship.place`, archive.org, Minecraft, Discord, RDP `AAB-324/PCHKHNYM`; **официальные TG/VK Крипера — см. видео 10**; код в `scripts/solutions/13-sites-doronin-and-communities/`.
 
 ## Подробные отчёты и архив — `appendix/`
+
+> **Примечание:** файлы `appendix/*` — исторические срезы на 20–22.12.2026 (хронология сохранена как есть); актуальный статус, даты и цифры — в корневом [`README.md`](../README.md) и корневых файлах `docs/1..13`.
 
 | Файл | За что отвечает |
 |---|---|

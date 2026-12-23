@@ -2,6 +2,8 @@
 
 # 07. Журнал покрытия и отрицательных результатов
 
+> **Исторический срез (20–22.12.2026):** актуальный статус, цифры и события 23.12.2026 — в корневом [`README.md`](../../README.md) и [`docs/README.md`](../README.md).
+
 > **Канонический разбор по видео:** [`../7-konec.md`](../7-konec.md), [`../8-live-stream-top-10000-private-keys.md`](../8-live-stream-top-10000-private-keys.md), [`../9-live-stream-station-20-04-rxc3l0hbegs.md`](../9-live-stream-station-20-04-rxc3l0hbegs.md), [`../10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md`](../10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md), [`../12-side-videos.md`](../12-side-videos.md), [`../13-sites-doronin-and-communities.md`](../13-sites-doronin-and-communities.md).
 
 Обновлено: 2026-12-19 12:48 UTC; дельта — 2026-12-20 ~05:30 UTC, ~16:20 UTC, ~20:35 UTC и 2026-12-21 ~09:02 UTC.
@@ -81,7 +83,7 @@
 
 Проверяется сейчас (по задачам):
 
-- [x] Поиск существующих сторонних разборов/решений ARG и финала (YouTube, Telegram, VK, Habr, DTF, Pikabu, Reddit, GitHub, форумы): готового решения/ключа/plaintext нет; см. `docs/04-osint-and-community.md`.
+- [x] Поиск существующих сторонних разборов/решений ARG и финала (YouTube, Telegram, VK, Habr, DTF, Pikabu, Reddit, GitHub, форумы): готового решения/ключа/plaintext нет; см. `docs/appendix/04-osint-and-community.md`.
 - [ ] Поиск по коду и paste-сайтам: GitHub/Gist/Sourcegraph/GitLab/pastebin/rentry и т.п. по `KcUNjUUsIWc`, `LXYMa45krME`, `AoGBAKICratUsY89t+4A`, префиксу `nA`.
 - [ ] Свежие публикации русскоязычных соцсетей/мессенджеров после 10:30 UTC 19.12 (включая утверждения чата «1 ключ подошёл», «там ссылка»).
 - [ ] Архивные копии и зеркала: Wayback Machine, archive.today, Invidious/Piped, кеши метаданных/live-чата, реуплоады.

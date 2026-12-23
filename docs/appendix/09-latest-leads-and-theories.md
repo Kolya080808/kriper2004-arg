@@ -1,5 +1,7 @@
 # 09. Свежие лиды, слухи и изменения после 00:20 UTC 20.12.2026
 
+> **Исторический срез (20–22.12.2026):** актуальный статус, цифры и события 23.12.2026 — в корневом [`README.md`](../../README.md) и [`docs/README.md`](../README.md).
+
 > **Канонический разбор по видео:** [`../9-live-stream-station-20-04-rxc3l0hbegs.md`](../9-live-stream-station-20-04-rxc3l0hbegs.md), [`../10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md`](../10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md), [`../11-lgnzo6-wcfq-walterino-recap.md`](../11-lgnzo6-wcfq-walterino-recap.md), [`../13-sites-doronin-and-communities.md`](../13-sites-doronin-and-communities.md).
 
 > **Навигация:** карта документов — [`README.md`](../README.md); консолидированное видео-досье — [`00-video-dossiers.md`](00-video-dossiers.md). См. также видео-досье: разделы 4 (`RXC3l0hbegs`), 5 (`3yUki0gNevU`) и 6 (сайты/Телеграм/VK) — там собраны актуальные таймлайны, таблицы и ссылки.

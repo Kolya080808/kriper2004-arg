@@ -1,5 +1,7 @@
 # 05. Инфраструктура: ограничения ресурсов, watchdog и wake-watcher
 
+> **Исторический срез (20–22.12.2026):** актуальный статус, цифры и события 23.12.2026 — в корневом [`README.md`](../../README.md) и [`docs/README.md`](../README.md).
+
 > **Канонический разбор по видео:** [`../8-live-stream-top-10000-private-keys.md`](../8-live-stream-top-10000-private-keys.md), [`../9-live-stream-station-20-04-rxc3l0hbegs.md`](../9-live-stream-station-20-04-rxc3l0hbegs.md), [`../10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md`](../10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md).
 
 > **Навигация:** карта документов — [`README.md`](../README.md); консолидированное видео-досье — [`00-video-dossiers.md`](00-video-dossiers.md).

@@ -1,5 +1,7 @@
 # 06. Хронология и текущий статус
 
+> **Исторический срез (20–22.12.2026):** актуальный статус, цифры и события 23.12.2026 — в корневом [`README.md`](../../README.md) и [`docs/README.md`](../README.md).
+
 > **Канонический разбор по видео:** [`../1-0-0.md`](../1-0-0.md), [`../7-konec.md`](../7-konec.md), [`../8-live-stream-top-10000-private-keys.md`](../8-live-stream-top-10000-private-keys.md), [`../9-live-stream-station-20-04-rxc3l0hbegs.md`](../9-live-stream-station-20-04-rxc3l0hbegs.md), [`../10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md`](../10-live-stream-shtab-kvartira-20-04-3yuki0gnevu.md), [`../13-sites-doronin-and-communities.md`](../13-sites-doronin-and-communities.md).
 
 > **Навигация:** карта документов — [`README.md`](../README.md); консолидированное видео-досье — [`00-video-dossiers.md`](00-video-dossiers.md).
@@ -66,7 +68,7 @@
 - [x] Целевой приватный ключ / открытый текст RSA — **не найден** по состоянию на 13:05 UTC; `TARGET_FOUND.json`/`target_plaintext.txt` отсутствуют.
 - [x] Поиск внешних записей финала: найдены репосты kkZn (4 части), лена, MSTAR, короткий стрим `khuZ5192zgI`; подтверждённого ключа нет, идёт покадровая проверка.
 - [ ] Подтверждение официальности/авторства стрима или связи тизера Krutoi с продолжением ARG.
-- [ ] Завершить проверку внешних разборов, архивных копий, соцсетей и публичных баз факторизации (см. `docs/07-progress-ledger.md`).
+- [ ] Завершить проверку внешних разборов, архивных копий, соцсетей и публичных баз факторизации (см. `docs/appendix/07-progress-ledger.md`).
 - [x] **21.12.2026 09:02 UTC:** перебор `window_scan` работает (`found=null`), новых постов в `t.me/krip204`/VK нет; актуальные цифры — в [`07`](07-progress-ledger.md), [`../7`](../7-konec.md) и корневом `README.md`.
 
 > Обновляйте этот файл и `README.md` по мере появления новых событий; технические детали и сырые логи остаются в локальной резервной копии `stream_backup/`.
